@@ -65,7 +65,8 @@ details p { color: var(--muted); margin: 10px 0 0; }
 .final .badge img { margin: 0 auto; }
 footer { max-width: 1120px; margin: 0 auto; padding: 24px 16px 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
 footer p { margin: 6px 0; }
-.langs-foot a { margin-right: 10px; }
+footer a { display: inline-block; padding: 6px 2px; min-height: 24px; }
+.langs-foot a { margin-right: 8px; padding: 6px 8px; }
 .langs-foot a[aria-current] { color: var(--text); text-decoration: none; }
 .small { font-size: .8rem; }
 .nf { text-align: center; padding: 96px 0; }
