@@ -304,7 +304,7 @@ footer a { display: inline-block; padding: 6px 2px; min-height: 24px; }
   .phone { height: min(52svh, 470px); }
   .glow { inset: 0; }
   .js .track-wrap { padding-left: 0; }
-  .pin-text .eyebrow { display: none; }
+  .pin-text .eyebrow { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .js .rail-v { display: none; }
   .js .step:not(.active) { display: none; }
   .js .step { opacity: 1; padding: 4px 0; }
