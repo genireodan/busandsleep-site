@@ -25,7 +25,9 @@
   <meta property="og:image:height" content="500">
   <meta property="og:locale" content="es_419">
   <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="../site.css">
+  <script src="../site.js" defer></script>
   <link rel="preload" as="image" href="../img/es/hero.webp">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "BusAndSleep", "operatingSystem": "Android", "applicationCategory": "TravelApplication", "inLanguage": "es", "description": "Duérmete en el bus, el metro o el tren y despierta justo antes de tu parada. Una alarma GPS que suena en silencio y con la pantalla apagada. Gratis en Android, sin cuenta.", "url": "https://busandsleep.com/es/", "image": "https://busandsleep.com/img/og-es.png", "installUrl": "https://play.google.com/store/apps/details?id=com.busandsleep.app&hl=es-419", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BusAndSleep", "email": "busandsleep@gmail.com", "url": "https://busandsleep.com"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cómo sabe cuándo despertarme?", "acceptedAnswer": {"@type": "Answer", "text": "Durante un viaje que tú inicias, BusAndSleep sigue tu posición con GPS y suena a la distancia que elegiste de tu parada (por ejemplo 500 m), o unos minutos antes de llegar."}}, {"@type": "Question", "name": "¿Suena en silencio y con la pantalla apagada?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Suena como un despertador de verdad, al volumen de alarma, en pantalla completa sobre la pantalla de bloqueo. Ajustes › Probar mi alarma revisa tu teléfono en 10 segundos."}}, {"@type": "Question", "name": "¿Y en túneles y en el metro?", "acceptedAnswer": {"@type": "Answer", "text": "Bajo tierra el GPS puede perderse. La pantalla de viaje muestra el estado del GPS y el seguimiento vuelve en cuanto regresa la señal. Para tramos subterráneos largos, pon una alarma de respaldo a una hora fija."}}, {"@type": "Question", "name": "¿Gasta mucha batería?", "acceptedAnswer": {"@type": "Answer", "text": "El GPS solo funciona durante un viaje y se detiene al llegar. Revisa con menos frecuencia cuando estás lejos de la parada, y te avisa antes de salir si la batería está baja."}}, {"@type": "Question", "name": "¿Se comparte mi ubicación?", "acceptedAnswer": {"@type": "Answer", "text": "No. No hay cuenta y tu posición nunca sale de tu teléfono. El mapa solo descarga la zona en pantalla y la búsqueda solo ve el texto que escribes."}}, {"@type": "Question", "name": "¿Hay versión para iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Llega muy pronto. Síguenos en TikTok o Instagram para saber el día que salga."}}, {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. La alarma y la alarma de respaldo son gratis para todos. Premium es opcional, mensual o anual, con prueba gratis."}}]}</script>
@@ -36,6 +38,13 @@
   <nav class="langs" aria-label="Idioma"><a href="../" hreflang="en" lang="en">EN</a><a href="../fr/" hreflang="fr" lang="fr">FR</a><a href="../es/" hreflang="es" lang="es" aria-current="page">ES</a><a href="../pt/" hreflang="pt" lang="pt">PT</a><a href="../it/" hreflang="it" lang="it">IT</a></nav>
 </header>
 <main>
+  <div class="road" aria-hidden="true"><svg viewBox="0 0 1000 140"><circle class="tw" cx="80" cy="20" r="2" style="animation-delay:0s"/><circle class="tw" cx="260" cy="12" r="1.5" style="animation-delay:1.2s"/><circle class="tw" cx="470" cy="30" r="2" style="animation-delay:0.6s"/><circle class="tw" cx="700" cy="10" r="1.5" style="animation-delay:1.8s"/><circle class="tw" cx="880" cy="26" r="2" style="animation-delay:0.3s"/><circle class="tw" cx="960" cy="60" r="1.5" style="animation-delay:2.2s"/><circle class="tw" cx="330" cy="52" r="1.5" style="animation-delay:1.5s"/>
+        <line class="dots" x1="20" y1="100" x2="980" y2="100"/>
+        <circle class="stop" cx="160" cy="100" r="9"/><circle class="stop" cx="360" cy="100" r="9"/><circle class="stop" cx="840" cy="100" r="9"/>
+        <circle class="halo" cx="600" cy="100" r="14"/><circle cx="600" cy="100" r="12" fill="#F5B83D"/>
+        <text class="label" x="600" y="134">Tu parada</text>
+        <g class="bus"><g class="zzz"><text x="92" y="26">z</text><text x="104" y="14">z</text><text x="118" y="2">z</text></g><g transform="translate(0 8)"><rect x="0" y="34" width="130" height="54" rx="14" fill="#F2F4FA"/><rect x="12" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="40" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="68" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="96" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="0" y="70" width="130" height="6" fill="#F5B83D"/><circle cx="30" cy="88" r="10" fill="#0E1222" stroke="#F2F4FA" stroke-width="3"/><circle cx="100" cy="88" r="10" fill="#0E1222" stroke="#F2F4FA" stroke-width="3"/></g></g>
+      </svg></div>
   <section class="hero">
     <div class="hero-text">
       <p class="eyebrow">Alarma de parada GPS</p>
@@ -52,50 +61,66 @@
     <div class="hero-phone"><img src="../img/es/hero.webp" width="420" height="883" alt="La alarma en pantalla completa sonando antes de la parada"></div>
   </section>
 
-  <section>
+  <section class="story" id="how">
     <h2>Cómo funciona</h2>
-    <ol class="steps">
-      <li class="step">
-        <img src="../img/es/step-1.webp" width="360" height="640" loading="lazy" alt="El editor de parada con el mapa y la distancia para despertar">
-        <h3><span class="num">1</span>Elige tu parada</h3>
-        <p>Toca una parada de bus, metro o tren en el mapa, o busca una dirección. Elige cuándo despertar: una distancia o unos minutos antes.</p>
-      </li>
-      <li class="step">
-        <img src="../img/es/step-2.webp" width="360" height="640" loading="lazy" alt="Un viaje en curso con la distancia restante">
-        <h3><span class="num">2</span>Inicia el viaje</h3>
-        <p>Toca iniciar y bloquea el teléfono. BusAndSleep sigue el viaje con GPS, solo mientras dura.</p>
-      </li>
-      <li class="step">
-        <img src="../img/es/step-3.webp" width="360" height="640" loading="lazy" alt="La alarma en pantalla completa sonando antes de la parada">
-        <h3><span class="num">3</span>Despierta a tiempo</h3>
-        <p>La alarma suena antes de tu parada, en pantalla completa sobre la pantalla de bloqueo, incluso en silencio.</p>
-      </li>
-    </ol>
+    <div class="story-grid">
+      <div class="stage" aria-hidden="true">
+        <div class="rail"><i class="rail-line"></i><i class="rail-stop" style="--at:0"></i><i class="rail-stop" style="--at:0.33"></i><i class="rail-stop" style="--at:0.66"></i><i class="rail-pin"></i>
+          <svg class="rail-bus" viewBox="0 30 130 70"><rect x="0" y="34" width="130" height="54" rx="14" fill="#F2F4FA"/><rect x="12" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="40" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="68" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="96" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="0" y="70" width="130" height="6" fill="#F5B83D"/><circle cx="30" cy="88" r="10" fill="#0E1222" stroke="#F2F4FA" stroke-width="3"/><circle cx="100" cy="88" r="10" fill="#0E1222" stroke="#F2F4FA" stroke-width="3"/></svg></div>
+        <div class="phone" data-state="3"><div class="phone-body">
+          <img class="scr scr-edit" src="../img/es/editor.webp" width="368" height="774" alt="" loading="lazy">
+          <svg class="edit-ring" viewBox="0 0 736 1548"><circle cx="367" cy="372" r="294" pathLength="1"/></svg>
+          <div class="scr scr-trip">
+            <span class="sb">7:42</span>
+            <div class="trip-head"><small>Rumbo a</small><b>Metro Insurgentes</b></div>
+            <div class="dial"><svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" pathLength="1"/></svg>
+              <div class="dial-num"><b data-km>2.4</b><span>km</span><small>restantes</small></div></div>
+            <div class="tiles"><div><small>Llegas en</small><b data-eta="unos {n} min">unos 9 min</b></div>
+              <div><small>Velocidad</small><b>18 km/h</b></div></div>
+            <div class="gps"><i></i>GPS bueno</div>
+          </div>
+          <div class="scr scr-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z"/></svg><span>Zzz…</span></div>
+          <div class="scr scr-alarm">
+            <div class="rings"><i></i><i></i><i></i></div>
+            <div class="bell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></svg></div>
+            <div class="alarm-text"><b class="wake">¡Despierta!</b><span class="almost">Casi en Metro Insurgentes</span><small>587 m restantes</small></div>
+            <div class="snooze">Posponer 2 min</div>
+            <div class="slide"><i>→</i><span>Desliza para detener</span></div>
+          </div>
+        </div></div>
+      </div>
+      <div class="chapters">
+        <article class="chapter"><h3><span class="num">1</span>Elige tu parada</h3><p>Toca una parada de bus, metro o tren en el mapa, o busca una dirección. Elige cuándo despertar: una distancia o unos minutos antes.</p></article>
+        <article class="chapter"><h3><span class="num">2</span>Inicia el viaje</h3><p>Toca iniciar. BusAndSleep sigue el viaje con GPS, solo mientras dura, y cuenta la distancia hasta tu parada.</p></article>
+        <article class="chapter"><h3><span class="num">3</span>Bloquea el teléfono</h3><p>Guárdalo en el bolsillo y cierra los ojos. El viaje sigue con la pantalla apagada.</p></article>
+        <article class="chapter"><h3><span class="num">4</span>Despierta a tiempo</h3><p>La alarma suena antes de tu parada, en pantalla completa sobre la pantalla de bloqueo, incluso en silencio.</p><button class="hear" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span>Escuchar la alarma</span></button></article>
+      </div>
+    </div>
   </section>
 
   <section class="cards">
-    <div class="card"><h2>Hecha para confiar en ella</h2><ul><li>Suena con la pantalla apagada y el teléfono en silencio, al volumen de alarma</li><li>Alarma en pantalla completa sobre la pantalla de bloqueo, con vibración</li><li>Posponer, y deslizar para detener, para que un toque dormido no la apague</li><li>Alarma de respaldo a una hora fija, por si se pierde el GPS</li><li>Te avisa si la batería está baja antes de salir</li><li>Te guía en los ajustes de batería que bloquean alarmas en algunos teléfonos</li></ul></div>
-    <div class="card"><h2>Privada por diseño</h2><ul><li>Sin cuenta ni registro</li><li>La ubicación solo se usa durante un viaje que tú inicias, y nunca sale de tu teléfono</li><li>Tus destinos e historial se quedan en tu teléfono</li></ul>
+    <div class="card" data-reveal><h2>Hecha para confiar en ella</h2><ul><li>Suena con la pantalla apagada y el teléfono en silencio, al volumen de alarma</li><li>Alarma en pantalla completa sobre la pantalla de bloqueo, con vibración</li><li>Posponer, y deslizar para detener, para que un toque dormido no la apague</li><li>Alarma de respaldo a una hora fija, por si se pierde el GPS</li><li>Te avisa si la batería está baja antes de salir</li><li>Te guía en los ajustes de batería que bloquean alarmas en algunos teléfonos</li></ul></div>
+    <div class="card" data-reveal style="--d:.12s"><h2>Privada por diseño</h2><ul><li>Sin cuenta ni registro</li><li>La ubicación solo se usa durante un viaje que tú inicias, y nunca sale de tu teléfono</li><li>Tus destinos e historial se quedan en tu teléfono</li></ul>
       <h2 class="sub">Pensada para</h2><ul><li>Quienes duermen en el bus, el tren, el metro o el tranvía camino al trabajo o a clases</li><li>Viajes largos y buses nocturnos, donde es fácil quedarse dormido</li><li>Ciudades y rutas que aún no conoces: la alarma te dice cuándo bajarte</li><li>Quien prefiere una alarma por ubicación en vez de adivinar la hora</li></ul></div>
   </section>
 
   <section class="cards plans">
-    <div class="card"><h2>Gratis para todos</h2><ul><li>La alarma, la alarma de respaldo y la prueba de alarma nunca se cobran</li><li>Hasta 2 destinos guardados</li><li>Paradas de bus, metro, tren y tranvía en el mapa</li><li>Comparte una parada con un amigo en un enlace</li><li>Un pequeño anuncio en las pantallas de inicio y de viaje, nunca en la alarma</li></ul></div>
-    <div class="card premium"><h2>Premium</h2><p class="note">Suscripción mensual o anual, con prueba gratis</p><ul><li>Destinos ilimitados y sin anuncios</li><li>Recordatorios de viaje los días y horas que elijas</li><li>Widget de pantalla de inicio: un toque inicia el viaje</li><li>Cualquier sonido o canción como alarma, despertar suave, vibrar primero</li><li>Estadísticas de viaje con gráficos</li><li>Guarda tus destinos y restáuralos en un teléfono nuevo</li></ul></div>
+    <div class="card" data-reveal><h2>Gratis para todos</h2><ul><li>La alarma, la alarma de respaldo y la prueba de alarma nunca se cobran</li><li>Hasta 2 destinos guardados</li><li>Paradas de bus, metro, tren y tranvía en el mapa</li><li>Comparte una parada con un amigo en un enlace</li><li>Un pequeño anuncio en las pantallas de inicio y de viaje, nunca en la alarma</li></ul></div>
+    <div class="card premium" data-reveal style="--d:.12s"><h2>Premium</h2><p class="note">Suscripción mensual o anual, con prueba gratis</p><ul><li>Destinos ilimitados y sin anuncios</li><li>Recordatorios de viaje los días y horas que elijas</li><li>Widget de pantalla de inicio: un toque inicia el viaje</li><li>Cualquier sonido o canción como alarma, despertar suave, vibrar primero</li><li>Estadísticas de viaje con gráficos</li><li>Guarda tus destinos y restáuralos en un teléfono nuevo</li></ul></div>
   </section>
 
   <section class="faq">
     <h2>Preguntas</h2>
-      <details><summary>¿Cómo sabe cuándo despertarme?</summary><p>Durante un viaje que tú inicias, BusAndSleep sigue tu posición con GPS y suena a la distancia que elegiste de tu parada (por ejemplo 500 m), o unos minutos antes de llegar.</p></details>
-      <details><summary>¿Suena en silencio y con la pantalla apagada?</summary><p>Sí. Suena como un despertador de verdad, al volumen de alarma, en pantalla completa sobre la pantalla de bloqueo. Ajustes › Probar mi alarma revisa tu teléfono en 10 segundos.</p></details>
-      <details><summary>¿Y en túneles y en el metro?</summary><p>Bajo tierra el GPS puede perderse. La pantalla de viaje muestra el estado del GPS y el seguimiento vuelve en cuanto regresa la señal. Para tramos subterráneos largos, pon una alarma de respaldo a una hora fija.</p></details>
-      <details><summary>¿Gasta mucha batería?</summary><p>El GPS solo funciona durante un viaje y se detiene al llegar. Revisa con menos frecuencia cuando estás lejos de la parada, y te avisa antes de salir si la batería está baja.</p></details>
-      <details><summary>¿Se comparte mi ubicación?</summary><p>No. No hay cuenta y tu posición nunca sale de tu teléfono. El mapa solo descarga la zona en pantalla y la búsqueda solo ve el texto que escribes.</p></details>
-      <details><summary>¿Hay versión para iPhone?</summary><p>Llega muy pronto. Síguenos en TikTok o Instagram para saber el día que salga.</p></details>
-      <details><summary>¿Es gratis?</summary><p>Sí. La alarma y la alarma de respaldo son gratis para todos. Premium es opcional, mensual o anual, con prueba gratis.</p></details>
+      <details data-reveal><summary>¿Cómo sabe cuándo despertarme?</summary><p>Durante un viaje que tú inicias, BusAndSleep sigue tu posición con GPS y suena a la distancia que elegiste de tu parada (por ejemplo 500 m), o unos minutos antes de llegar.</p></details>
+      <details data-reveal><summary>¿Suena en silencio y con la pantalla apagada?</summary><p>Sí. Suena como un despertador de verdad, al volumen de alarma, en pantalla completa sobre la pantalla de bloqueo. Ajustes › Probar mi alarma revisa tu teléfono en 10 segundos.</p></details>
+      <details data-reveal><summary>¿Y en túneles y en el metro?</summary><p>Bajo tierra el GPS puede perderse. La pantalla de viaje muestra el estado del GPS y el seguimiento vuelve en cuanto regresa la señal. Para tramos subterráneos largos, pon una alarma de respaldo a una hora fija.</p></details>
+      <details data-reveal><summary>¿Gasta mucha batería?</summary><p>El GPS solo funciona durante un viaje y se detiene al llegar. Revisa con menos frecuencia cuando estás lejos de la parada, y te avisa antes de salir si la batería está baja.</p></details>
+      <details data-reveal><summary>¿Se comparte mi ubicación?</summary><p>No. No hay cuenta y tu posición nunca sale de tu teléfono. El mapa solo descarga la zona en pantalla y la búsqueda solo ve el texto que escribes.</p></details>
+      <details data-reveal><summary>¿Hay versión para iPhone?</summary><p>Llega muy pronto. Síguenos en TikTok o Instagram para saber el día que salga.</p></details>
+      <details data-reveal><summary>¿Es gratis?</summary><p>Sí. La alarma y la alarma de respaldo son gratis para todos. Premium es opcional, mensual o anual, con prueba gratis.</p></details>
   </section>
 
-  <section class="final">
+  <section class="final" data-reveal>
     <h2>Nunca más te pases de tu parada.</h2>
     <p>Gratis en Google Play. Sin cuenta.</p>
     <a class="badge" href="https://play.google.com/store/apps/details?id=com.busandsleep.app&amp;hl=es-419&amp;referrer=utm_source%3Dbusandsleep.com%26utm_medium%3Dwebsite"><img src="../img/play-es.png" width="194" height="75" alt="Disponible en Google Play"></a>

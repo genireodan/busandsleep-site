@@ -25,7 +25,9 @@
   <meta property="og:image:height" content="500">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
   <link rel="preload" as="image" href="img/en/hero.webp">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "BusAndSleep", "operatingSystem": "Android", "applicationCategory": "TravelApplication", "inLanguage": "en", "description": "Fall asleep on the bus, train or metro and wake up just before your stop. A GPS stop alarm that rings on silent with the screen off. Free on Android, no account.", "url": "https://busandsleep.com/", "image": "https://busandsleep.com/img/og-en.png", "installUrl": "https://play.google.com/store/apps/details?id=com.busandsleep.app&hl=en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BusAndSleep", "email": "busandsleep@gmail.com", "url": "https://busandsleep.com"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How does it know when to wake me?", "acceptedAnswer": {"@type": "Answer", "text": "During a trip you start, BusAndSleep follows your position with GPS and rings at the distance you chose from your stop (for example 500 m), or a few minutes before you arrive."}}, {"@type": "Question", "name": "Does it ring on silent, with the screen off?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It rings like a real alarm clock, on the alarm volume, with a full-screen alarm over the lock screen. Settings › Test my alarm checks your phone in 10 seconds."}}, {"@type": "Question", "name": "What about tunnels and the metro?", "acceptedAnswer": {"@type": "Answer", "text": "Underground, GPS can drop. The trip screen shows the GPS state and tracking resumes as soon as the signal is back. For long underground stretches, set a backup alarm at a time as a safety net."}}, {"@type": "Question", "name": "Does it drain the battery?", "acceptedAnswer": {"@type": "Answer", "text": "GPS only runs during a trip and stops when you arrive. It checks less often while you are far from the stop, and warns you before you set off if the battery is low."}}, {"@type": "Question", "name": "Is my location shared?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no account, and your position never leaves your phone. The map only downloads the area on screen, and place search only sees the text you type."}}, {"@type": "Question", "name": "Is there an iPhone version?", "acceptedAnswer": {"@type": "Answer", "text": "It's coming soon. Follow us on TikTok or Instagram to know the day it's out."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The alarm and the backup alarm are free for everyone. Premium is optional, monthly or yearly, with a free trial."}}]}</script>
@@ -36,6 +38,13 @@
   <nav class="langs" aria-label="Language"><a href="" hreflang="en" lang="en" aria-current="page">EN</a><a href="fr/" hreflang="fr" lang="fr">FR</a><a href="es/" hreflang="es" lang="es">ES</a><a href="pt/" hreflang="pt" lang="pt">PT</a><a href="it/" hreflang="it" lang="it">IT</a></nav>
 </header>
 <main>
+  <div class="road" aria-hidden="true"><svg viewBox="0 0 1000 140"><circle class="tw" cx="80" cy="20" r="2" style="animation-delay:0s"/><circle class="tw" cx="260" cy="12" r="1.5" style="animation-delay:1.2s"/><circle class="tw" cx="470" cy="30" r="2" style="animation-delay:0.6s"/><circle class="tw" cx="700" cy="10" r="1.5" style="animation-delay:1.8s"/><circle class="tw" cx="880" cy="26" r="2" style="animation-delay:0.3s"/><circle class="tw" cx="960" cy="60" r="1.5" style="animation-delay:2.2s"/><circle class="tw" cx="330" cy="52" r="1.5" style="animation-delay:1.5s"/>
+        <line class="dots" x1="20" y1="100" x2="980" y2="100"/>
+        <circle class="stop" cx="160" cy="100" r="9"/><circle class="stop" cx="360" cy="100" r="9"/><circle class="stop" cx="840" cy="100" r="9"/>
+        <circle class="halo" cx="600" cy="100" r="14"/><circle cx="600" cy="100" r="12" fill="#F5B83D"/>
+        <text class="label" x="600" y="134">Your stop</text>
+        <g class="bus"><g class="zzz"><text x="92" y="26">z</text><text x="104" y="14">z</text><text x="118" y="2">z</text></g><g transform="translate(0 8)"><rect x="0" y="34" width="130" height="54" rx="14" fill="#F2F4FA"/><rect x="12" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="40" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="68" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="96" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="0" y="70" width="130" height="6" fill="#F5B83D"/><circle cx="30" cy="88" r="10" fill="#0E1222" stroke="#F2F4FA" stroke-width="3"/><circle cx="100" cy="88" r="10" fill="#0E1222" stroke="#F2F4FA" stroke-width="3"/></g></g>
+      </svg></div>
   <section class="hero">
     <div class="hero-text">
       <p class="eyebrow">GPS stop alarm</p>
@@ -52,50 +61,66 @@
     <div class="hero-phone"><img src="img/en/hero.webp" width="420" height="883" alt="The full-screen alarm ringing before the stop"></div>
   </section>
 
-  <section>
+  <section class="story" id="how">
     <h2>How it works</h2>
-    <ol class="steps">
-      <li class="step">
-        <img src="img/en/step-1.webp" width="360" height="640" loading="lazy" alt="The stop editor with a map and the wake distance">
-        <h3><span class="num">1</span>Pick your stop</h3>
-        <p>Tap a bus, metro or train stop on the map, or search an address. Choose when to wake: a distance or minutes before.</p>
-      </li>
-      <li class="step">
-        <img src="img/en/step-2.webp" width="360" height="640" loading="lazy" alt="A trip in progress with the distance left">
-        <h3><span class="num">2</span>Start the trip</h3>
-        <p>Tap play and lock your phone. BusAndSleep follows the trip with GPS, only while it runs.</p>
-      </li>
-      <li class="step">
-        <img src="img/en/step-3.webp" width="360" height="640" loading="lazy" alt="The full-screen alarm ringing before the stop">
-        <h3><span class="num">3</span>Wake up on time</h3>
-        <p>The alarm rings before your stop, full screen on the lock screen, even on silent.</p>
-      </li>
-    </ol>
+    <div class="story-grid">
+      <div class="stage" aria-hidden="true">
+        <div class="rail"><i class="rail-line"></i><i class="rail-stop" style="--at:0"></i><i class="rail-stop" style="--at:0.33"></i><i class="rail-stop" style="--at:0.66"></i><i class="rail-pin"></i>
+          <svg class="rail-bus" viewBox="0 30 130 70"><rect x="0" y="34" width="130" height="54" rx="14" fill="#F2F4FA"/><rect x="12" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="40" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="68" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="96" y="44" width="22" height="18" rx="4" fill="#1B2442"/><rect x="0" y="70" width="130" height="6" fill="#F5B83D"/><circle cx="30" cy="88" r="10" fill="#0E1222" stroke="#F2F4FA" stroke-width="3"/><circle cx="100" cy="88" r="10" fill="#0E1222" stroke="#F2F4FA" stroke-width="3"/></svg></div>
+        <div class="phone" data-state="3"><div class="phone-body">
+          <img class="scr scr-edit" src="img/en/editor.webp" width="368" height="774" alt="" loading="lazy">
+          <svg class="edit-ring" viewBox="0 0 736 1548"><circle cx="367" cy="372" r="294" pathLength="1"/></svg>
+          <div class="scr scr-trip">
+            <span class="sb">7:42</span>
+            <div class="trip-head"><small>Heading to</small><b>Gare de Lyon</b></div>
+            <div class="dial"><svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" pathLength="1"/></svg>
+              <div class="dial-num"><b data-km>2.4</b><span>km</span><small>to go</small></div></div>
+            <div class="tiles"><div><small>Arriving in</small><b data-eta="about {n} min">about 9 min</b></div>
+              <div><small>Speed</small><b>18 km/h</b></div></div>
+            <div class="gps"><i></i>GPS good</div>
+          </div>
+          <div class="scr scr-lock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z"/></svg><span>Zzz…</span></div>
+          <div class="scr scr-alarm">
+            <div class="rings"><i></i><i></i><i></i></div>
+            <div class="bell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></svg></div>
+            <div class="alarm-text"><b class="wake">Wake up!</b><span class="almost">Almost at Gare de Lyon</span><small>587 m to go</small></div>
+            <div class="snooze">Snooze 2 min</div>
+            <div class="slide"><i>→</i><span>Slide to dismiss</span></div>
+          </div>
+        </div></div>
+      </div>
+      <div class="chapters">
+        <article class="chapter"><h3><span class="num">1</span>Pick your stop</h3><p>Tap a bus, metro or train stop on the map, or search an address. Choose when to wake: a distance or minutes before.</p></article>
+        <article class="chapter"><h3><span class="num">2</span>Start the trip</h3><p>Tap play. BusAndSleep follows the trip with GPS, only while it runs, and counts down the distance to your stop.</p></article>
+        <article class="chapter"><h3><span class="num">3</span>Lock your phone</h3><p>Put it in your pocket and close your eyes. The trip keeps going with the screen off.</p></article>
+        <article class="chapter"><h3><span class="num">4</span>Wake up on time</h3><p>The alarm rings before your stop, full screen on the lock screen, even on silent.</p><button class="hear" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span>Hear the alarm</span></button></article>
+      </div>
+    </div>
   </section>
 
   <section class="cards">
-    <div class="card"><h2>Made to be trusted</h2><ul><li>Rings with the screen off and the phone on silent, using the alarm volume</li><li>Full-screen alarm on the lock screen, with vibration</li><li>Snooze, and slide to dismiss so a sleepy tap doesn&#x27;t stop it</li><li>Backup alarm at a set time, in case GPS is lost</li><li>Warns you about a low battery before you set off</li><li>Guides you through the battery settings that stop alarms on some phones</li></ul></div>
-    <div class="card"><h2>Private by design</h2><ul><li>No account, no sign-up</li><li>Location is used only during a trip you start, and never leaves your phone</li><li>Your destinations and trip history stay on your phone</li></ul>
+    <div class="card" data-reveal><h2>Made to be trusted</h2><ul><li>Rings with the screen off and the phone on silent, using the alarm volume</li><li>Full-screen alarm on the lock screen, with vibration</li><li>Snooze, and slide to dismiss so a sleepy tap doesn&#x27;t stop it</li><li>Backup alarm at a set time, in case GPS is lost</li><li>Warns you about a low battery before you set off</li><li>Guides you through the battery settings that stop alarms on some phones</li></ul></div>
+    <div class="card" data-reveal style="--d:.12s"><h2>Private by design</h2><ul><li>No account, no sign-up</li><li>Location is used only during a trip you start, and never leaves your phone</li><li>Your destinations and trip history stay on your phone</li></ul>
       <h2 class="sub">Made for</h2><ul><li>Commuters who nap on the bus, train, subway or tram</li><li>Long trips and night buses, where it&#x27;s easy to fall asleep</li><li>New cities and routes: the alarm tells you when to get off</li><li>Anyone who wants a location alarm instead of guessing a time</li></ul></div>
   </section>
 
   <section class="cards plans">
-    <div class="card"><h2>Free for everyone</h2><ul><li>The alarm, the backup alarm and the alarm test, never behind a paywall</li><li>Up to 2 saved destinations</li><li>Bus, metro, train and tram stops on the map</li><li>Share a stop with a friend in one link</li><li>A small ad on the home and trip screens, never on the alarm</li></ul></div>
-    <div class="card premium"><h2>Premium</h2><p class="note">Monthly or yearly subscription, with a free trial</p><ul><li>Unlimited destinations and no ads</li><li>Trip reminders on the days and times you choose</li><li>Home-screen widget: one tap starts the trip</li><li>Any sound or song as your alarm, gentle wake, vibrate first</li><li>Commute stats with charts</li><li>Back up your destinations and restore them on a new phone</li></ul></div>
+    <div class="card" data-reveal><h2>Free for everyone</h2><ul><li>The alarm, the backup alarm and the alarm test, never behind a paywall</li><li>Up to 2 saved destinations</li><li>Bus, metro, train and tram stops on the map</li><li>Share a stop with a friend in one link</li><li>A small ad on the home and trip screens, never on the alarm</li></ul></div>
+    <div class="card premium" data-reveal style="--d:.12s"><h2>Premium</h2><p class="note">Monthly or yearly subscription, with a free trial</p><ul><li>Unlimited destinations and no ads</li><li>Trip reminders on the days and times you choose</li><li>Home-screen widget: one tap starts the trip</li><li>Any sound or song as your alarm, gentle wake, vibrate first</li><li>Commute stats with charts</li><li>Back up your destinations and restore them on a new phone</li></ul></div>
   </section>
 
   <section class="faq">
     <h2>Questions</h2>
-      <details><summary>How does it know when to wake me?</summary><p>During a trip you start, BusAndSleep follows your position with GPS and rings at the distance you chose from your stop (for example 500 m), or a few minutes before you arrive.</p></details>
-      <details><summary>Does it ring on silent, with the screen off?</summary><p>Yes. It rings like a real alarm clock, on the alarm volume, with a full-screen alarm over the lock screen. Settings › Test my alarm checks your phone in 10 seconds.</p></details>
-      <details><summary>What about tunnels and the metro?</summary><p>Underground, GPS can drop. The trip screen shows the GPS state and tracking resumes as soon as the signal is back. For long underground stretches, set a backup alarm at a time as a safety net.</p></details>
-      <details><summary>Does it drain the battery?</summary><p>GPS only runs during a trip and stops when you arrive. It checks less often while you are far from the stop, and warns you before you set off if the battery is low.</p></details>
-      <details><summary>Is my location shared?</summary><p>No. There is no account, and your position never leaves your phone. The map only downloads the area on screen, and place search only sees the text you type.</p></details>
-      <details><summary>Is there an iPhone version?</summary><p>It&#x27;s coming soon. Follow us on TikTok or Instagram to know the day it&#x27;s out.</p></details>
-      <details><summary>Is it free?</summary><p>Yes. The alarm and the backup alarm are free for everyone. Premium is optional, monthly or yearly, with a free trial.</p></details>
+      <details data-reveal><summary>How does it know when to wake me?</summary><p>During a trip you start, BusAndSleep follows your position with GPS and rings at the distance you chose from your stop (for example 500 m), or a few minutes before you arrive.</p></details>
+      <details data-reveal><summary>Does it ring on silent, with the screen off?</summary><p>Yes. It rings like a real alarm clock, on the alarm volume, with a full-screen alarm over the lock screen. Settings › Test my alarm checks your phone in 10 seconds.</p></details>
+      <details data-reveal><summary>What about tunnels and the metro?</summary><p>Underground, GPS can drop. The trip screen shows the GPS state and tracking resumes as soon as the signal is back. For long underground stretches, set a backup alarm at a time as a safety net.</p></details>
+      <details data-reveal><summary>Does it drain the battery?</summary><p>GPS only runs during a trip and stops when you arrive. It checks less often while you are far from the stop, and warns you before you set off if the battery is low.</p></details>
+      <details data-reveal><summary>Is my location shared?</summary><p>No. There is no account, and your position never leaves your phone. The map only downloads the area on screen, and place search only sees the text you type.</p></details>
+      <details data-reveal><summary>Is there an iPhone version?</summary><p>It&#x27;s coming soon. Follow us on TikTok or Instagram to know the day it&#x27;s out.</p></details>
+      <details data-reveal><summary>Is it free?</summary><p>Yes. The alarm and the backup alarm are free for everyone. Premium is optional, monthly or yearly, with a free trial.</p></details>
   </section>
 
-  <section class="final">
+  <section class="final" data-reveal>
     <h2>Never miss your stop again.</h2>
     <p>Free on Google Play. No account needed.</p>
     <a class="badge" href="https://play.google.com/store/apps/details?id=com.busandsleep.app&amp;hl=en&amp;referrer=utm_source%3Dbusandsleep.com%26utm_medium%3Dwebsite"><img src="img/play-en.png" width="194" height="75" alt="Get it on Google Play"></a>
