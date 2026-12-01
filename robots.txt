@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://busandsleep.com/sitemap.xml

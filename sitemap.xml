@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://busandsleep.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://busandsleep.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://busandsleep.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://busandsleep.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://busandsleep.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://busandsleep.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://busandsleep.com/"/>
+  </url>
+  <url>
+    <loc>https://busandsleep.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://busandsleep.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://busandsleep.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://busandsleep.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://busandsleep.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://busandsleep.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://busandsleep.com/"/>
+  </url>
+  <url>
+    <loc>https://busandsleep.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://busandsleep.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://busandsleep.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://busandsleep.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://busandsleep.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://busandsleep.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://busandsleep.com/"/>
+  </url>
+  <url>
+    <loc>https://busandsleep.com/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://busandsleep.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://busandsleep.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://busandsleep.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://busandsleep.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://busandsleep.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://busandsleep.com/"/>
+  </url>
+  <url>
+    <loc>https://busandsleep.com/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://busandsleep.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://busandsleep.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://busandsleep.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://busandsleep.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://busandsleep.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://busandsleep.com/"/>
+  </url>
+  <url>
+    <loc>https://busandsleep.com/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://busandsleep.com/terms.html</loc>
+  </url>
+  <url>
+    <loc>https://busandsleep.com/delete-data.html</loc>
+  </url>
+</urlset>
